@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.env
+venv/
+*.egg-info/
+
+# CSV-файлы с результатами (создаются при запуске)
+currency_report.csv
+
+# Файлы IDE
+.idea/
+.vscode/
+*.swp
+*.swo
